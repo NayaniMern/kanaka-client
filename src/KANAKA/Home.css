@@ -1,0 +1,213 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "Playfair Display", serif;
+}
+
+.carousel-inner img {
+  height: 75vh !important;
+  width: 100%;
+  background-repeat: no-repeat;
+ 
+
+  object-fit: cover;
+ 
+}
+
+.custom-caption {
+  bottom: 35%;
+}
+
+.banner-title {
+  font-size: 60px;
+  font-weight: 700;
+  text-shadow: 0px 3px 10px rgba(0,0,0,0.5);
+}
+
+.banner-text {
+  font-size: 22px;
+  margin-top: 10px;
+  margin-bottom: 25px;
+  text-shadow: 0px 3px 8px rgba(0,0,0,0.4);
+}
+
+.banner-buttons .btn {
+  padding: 12px 28px;
+ 
+  border-radius: 30px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .custom-caption {
+    bottom: 20%;
+  }
+  .banner-title {
+    font-size: 40px;
+  }
+  .banner-text {
+    font-size: 20px;
+  }
+}
+
+/*CATEGORY*/
+.category-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.category-card img:hover {
+  transform: scale(1.05);
+}
+
+.categories h2,.about-container h2,.testi-title{
+   color: #3B2A21;
+text-shadow: 2px 4px 8px gold;   
+ text-align: center;
+ text-transform: uppercase;
+ font-weight: 600;
+ margin-top: 30px;
+}
+
+
+.about-text {
+  font-size: 17px;
+  line-height: 1.7;
+  color: black;
+}
+.about-img {
+  border-radius: 10px;
+}
+
+.discount-container {
+  background-color: #f3e9e3;
+  border-radius: 20px;
+  padding: 50px 40px;
+  margin-top: 40px;
+}
+
+.small-title {
+  font-size: 18px;
+  letter-spacing: 2px;
+  color: #d1873d;
+  font-weight: 600;
+}
+
+.main-title {
+  font-size: 64px;
+  font-family: "Times New Roman", serif;
+  font-weight: bold;
+  color: #c37425;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: black;
+  margin-top: 10px;
+  margin-bottom: 25px;
+  width: 80%;
+}
+
+.discount-btn {
+  background-color: #885a22;
+  color: white;
+  padding: 10px 25px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+}
+
+.discount-btn:hover {
+  background-color: #a0794c;
+}
+
+/* IMAGE PART */
+.img-wrapper {
+  
+  padding: 15px;
+  border-radius: 200px 200px 0 0;
+  overflow: hidden;
+  width: 80%;
+  margin: auto;
+}
+
+.offer-img {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .main-title {
+    font-size: 40px;
+  }
+  .subtitle {
+    width: 100%;
+  }
+  .img-wrapper {
+    width: 100%;
+  }
+}
+
+.testimonial-section {
+  margin: 60px auto;
+  text-align: center;
+}
+
+
+.testi-subtitle {
+  color: black;
+  font-size: 18px;
+}
+
+.testi-card {
+  background: #fffaf5;
+  border-radius: 18px;
+  padding: 25px 22px;
+  margin-top: 25px;
+  height: 100%;
+  box-shadow: 0 4px 15px rgba(194, 163, 131, 0.18);
+  transition: all 0.3s ease;
+  border: 1px solid #e6d4c3;
+}
+
+.testi-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(194, 163, 131, 0.3);
+}
+
+.testi-icon {
+  font-size: 28px;
+  color: #c49b2a;
+  margin-bottom: 15px;
+}
+
+.review-text {
+  font-size: 18px;
+  color: black;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.reviewer-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #9a5815;
+}
+
+.reviewer-role {
+  font-size: 17px;
+  color: #181410;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .testi-title {
+    font-size: 28px;
+  }
+}
+
+
